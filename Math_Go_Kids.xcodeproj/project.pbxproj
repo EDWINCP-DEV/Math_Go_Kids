@@ -8,11 +8,13 @@
 
 /* Begin PBXBuildFile section */
 		602592AC2FDD112E00A96359 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 602592AB2FDD112E00A96359 /* AVFoundation.framework */; };
+		60938B632FFC085B0015BFEA /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 60938B622FFC085B0015BFEA /* AVKit.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		602592AB2FDD112E00A96359 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
 		6047E6382FD1E141000CFA81 /* Math_Go_Kids.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Math_Go_Kids.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		60938B622FFC085B0015BFEA /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -41,6 +43,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				60938B632FFC085B0015BFEA /* AVKit.framework in Frameworks */,
 				602592AC2FDD112E00A96359 /* AVFoundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -51,6 +54,7 @@
 		602592AA2FDD112E00A96359 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				60938B622FFC085B0015BFEA /* AVKit.framework */,
 				602592AB2FDD112E00A96359 /* AVFoundation.framework */,
 			);
 			name = Frameworks;
@@ -160,7 +164,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = QWQ8K279B4;
+				DEVELOPMENT_TEAM = Z754N9WQS2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Math_Go_Kids/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -173,7 +177,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.EwinCP-Dev.Math-Go-Kids";
+				PRODUCT_BUNDLE_IDENTIFIER = com.EwinCP.Dev.Math.Go.Kids;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -192,7 +196,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = QWQ8K279B4;
+				DEVELOPMENT_TEAM = Z754N9WQS2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Math_Go_Kids/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -205,7 +209,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.EwinCP-Dev.Math-Go-Kids";
+				PRODUCT_BUNDLE_IDENTIFIER = com.EwinCP.Dev.Math.Go.Kids;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;

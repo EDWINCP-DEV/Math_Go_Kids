@@ -26,6 +26,12 @@ class ViewController: UIViewController {
         startLoadingSimulation()
     }
     
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        
+          GameManager.shared.reproducirMusicaDeFondo(nombreArchivo: "Math_Go_Kids")
+    }
+    
     // MARK: - UI Setup
     private func setupProgressViewStyle() {
         progressView.progress = currentProgress
@@ -79,8 +85,26 @@ class ViewController: UIViewController {
     
     // MARK: - Navigation
     private func navigateToNextScreen() {
-        print("¡Carga completa! Transición a la pantalla de Perfil.")
-        self.performSegue(withIdentifier: "goToProfile", sender: self)
+        print("¡Carga completa! Validando sesión del jugador...")
+        
+        let nombreGuardado = UserDefaults.standard.string(forKey: "nombreJugador") ?? ""
+        
+        if !nombreGuardado.isEmpty {
+            print("👤 Sesión detectada: ¡Hola de nuevo, \(nombreGuardado)! Directo al Mapa.")
+            self.performSegue(withIdentifier: "goToWorldsDirect", sender: self)
+        } else {
+            print("🆕 No hay sesión activa. Enviando a selección de Avatar.")
+            self.performSegue(withIdentifier: "goToProfile", sender: self)
+        }
+    }
+    
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        if segue.identifier == "goToWorldsDirect" {
+            if let destinoVC = segue.destination as? MundosViewController {
+                destinoVC.nombreJugador = GameManager.shared.nombreJugador
+                destinoVC.avatarImageName = GameManager.shared.avatarImageName
+            }
+        }
     }
     
     deinit {

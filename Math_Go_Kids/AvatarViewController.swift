@@ -29,6 +29,7 @@ class AvatarViewController: UIViewController, UITextFieldDelegate {
         setupUI()
         setupKeyboardObservers()
         nameTextField.delegate = self
+        GameManager.shared.reproducirMusicaDeFondo(nombreArchivo: "login")
     }
     
     override func viewDidAppear(_ animated: Bool) {
@@ -42,10 +43,9 @@ class AvatarViewController: UIViewController, UITextFieldDelegate {
         if let container = videoContainerView {
             playerLayer?.frame = container.bounds
         }
-         avatarButtons?.forEach { boton in
-            boton.layer.cornerRadius = boton.frame.height / 2
+        
+        avatarButtons?.forEach { boton in
             boton.clipsToBounds = true
-            
             boton.imageView?.contentMode = .scaleAspectFill
             
             if boton == avatarSeleccionado {
@@ -107,14 +107,12 @@ class AvatarViewController: UIViewController, UITextFieldDelegate {
     // MARK: - @IBActions de Navegación
     @IBAction func atrasButtonTapped(_ sender: UIButton) {
         player?.pause()
-        
         self.dismiss(animated: true, completion: nil)
     }
     
     // MARK: - @IBActions de Interacción
     @IBAction func avatarButtonTapped(_ sender: UIButton) {
         self.avatarSeleccionado = sender
-        
         self.view.setNeedsLayout()
         
         sender.transform = CGAffineTransform(scaleX: 0.9, y: 0.9)
@@ -124,27 +122,33 @@ class AvatarViewController: UIViewController, UITextFieldDelegate {
     }
     
     @IBAction func jugarButtonTapped(_ sender: UIButton) {
-        view.endEditing(true)
-        
-        guard let nombre = nameTextField.text, !nombre.isEmpty else {
-            print("🚨 Por favor, escribe tu nombre antes de iniciar la aventura.")
-            return
+            view.endEditing(true)
+            
+            guard let nombre = nameTextField.text, !nombre.isEmpty else {
+                print("🚨 Por favor, escribe tu nombre antes de iniciar la aventura.")
+                return
+            }
+            
+            guard avatarSeleccionado != nil else {
+                print("🚨 Elige un avatar de compañero antes de jugar.")
+                return
+            }
+            
+            GameManager.shared.nombreJugador = nombre
+            if let boton = avatarSeleccionado {
+                if boton.tag == 1 { GameManager.shared.avatarImageName = "Buho" }
+                else if boton.tag == 2 { GameManager.shared.avatarImageName = "Conejo" }
+                else if boton.tag == 3 { GameManager.shared.avatarImageName = "Mapache" }
+                else if boton.tag == 4 { GameManager.shared.avatarImageName = "Zorro" }
+            }
+            
+            print("🎉 ¡Sesión creada y guardada para: \(GameManager.shared.nombreJugador)!")
+            player?.pause()
+            
+            self.performSegue(withIdentifier: "goToWorlds", sender: self)
         }
-        
-        guard avatarSeleccionado != nil else {
-            print("🚨 Elige un avatar de compañero antes de jugar.")
-            return
-        }
-        
-        self.nombreUsuario = nombre
-        print("🎉 ¡Aventura iniciada para el jugador: \(self.nombreUsuario)!")
-        
-        player?.pause()
-        
-        self.performSegue(withIdentifier: "goToWorlds", sender: self)
-    }
     
-    // MARK: - Keyboard Handling (Mantiene el input visible)
+    // MARK: - Keyboard Handling
     private func setupKeyboardObservers() {
         NotificationCenter.default.addObserver(self, selector: #selector(keyboardWillShow), name: UIResponder.keyboardWillShowNotification, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(keyboardWillHide), name: UIResponder.keyboardWillHideNotification, object: nil)
@@ -178,6 +182,21 @@ class AvatarViewController: UIViewController, UITextFieldDelegate {
     func textFieldShouldReturn(_ textField: UITextField) -> Bool {
         textField.resignFirstResponder()
         return true
+    }
+    
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        if segue.identifier == "goToWorlds" {
+            if let destinoVC = segue.destination as? MundosViewController {
+                destinoVC.nombreJugador = nameTextField.text ?? "Aventurero"
+                
+                if let boton = avatarSeleccionado {
+                    if boton.tag == 1 { destinoVC.avatarImageName = "buho" }
+                    else if boton.tag == 2 { destinoVC.avatarImageName = "Conejo" }
+                    else if boton.tag == 3 { destinoVC.avatarImageName = "Mapache" }
+                    else if boton.tag == 4 { destinoVC.avatarImageName = "Zorro" }
+                }
+            }
+        }
     }
     
     // MARK: - Deinitialization
