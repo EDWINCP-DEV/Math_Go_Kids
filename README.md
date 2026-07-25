@@ -6,11 +6,11 @@
 
 ## 🖼️ Vista Previa del Proyecto
 
-<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 24" src="https://github.com/user-attachments/assets/28cc02e2-447b-4692-bedc-c6d781ca29db" /> | <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 28" src="https://github.com/user-attachments/assets/1542fbd8-b736-44e5-b179-d170198f241e" />
-
-| Pantalla Principal | 
+| Pantalla Principal |
 <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 46 52" src="https://github.com/user-attachments/assets/602a518e-d642-4784-9854-df0c83dedcfb" /> 
-| Módulo Interactivo | 
+
+| Módulo Interactivo |
+
 <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 24" src="https://github.com/user-attachments/assets/28cc02e2-447b-4692-bedc-c6d781ca29db" />
 <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 28" src="https://github.com/user-attachments/assets/1542fbd8-b736-44e5-b179-d170198f241e" />
 
