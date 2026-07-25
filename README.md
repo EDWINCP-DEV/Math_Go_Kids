@@ -44,3 +44,9 @@
 1. Clona este repositorio:
    ```bash
    git clone [https://github.com/EDWINCP-DEV/Math_Go_Kids.git](https://github.com/EDWINCP-DEV/Math_Go_Kids.git)
+
+
+## 👥 Colaboradores
+
+* **Edwin Oswaldo Corona Pérez** ([@EDWINCP-DEV](https://github.com/EDWINCP-DEV)) – Desarrollador Principal / Integración UI-Lógica & Desarrollador
+* **Leticia Sanchez Hernandez** ([@lety-sh](https://github.com/lety-sh)) – Colaboradora / Integración UI-Lógica & Desarrollador
