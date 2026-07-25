@@ -7,6 +7,7 @@
 ## 🖼️ Vista Previa del Proyecto
 
 | Pantalla Principal |
+
 <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 46 52" src="https://github.com/user-attachments/assets/602a518e-d642-4784-9854-df0c83dedcfb" /> 
 
 | Módulo Interactivo |
