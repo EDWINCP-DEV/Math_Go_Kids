@@ -6,14 +6,9 @@
 
 ## 🖼️ Vista Previa del Proyecto
 
-<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 28" src="https://github.com/user-attachments/assets/dce94a8a-99df-4143-9849-3dc9ff352d16" />
+<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 24" src="https://github.com/user-attachments/assets/28cc02e2-447b-4692-bedc-c6d781ca29db" /> | <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 28" src="https://github.com/user-attachments/assets/1542fbd8-b736-44e5-b179-d170198f241e" />
 
-
-| Pantalla Principal / Perfiles | Módulo Interactivo | Reproducción de Conte<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 46 52" src="https://github.com/user-attachments/assets/4a4b2159-2870-4613-855e-f40e9c3a6eaa" />
-<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 24" src="https://github.com/user-attachments/assets/97026e3e-24e3-44bd-acb1-7f57d81d5034" />
-nido |
-| :---: | :---: | :---: |
-| `![Perfiles](link_o_ruta_de_imagen)` | `![Modulo](link_o_ruta_de_imagen)` | `![Video](link_o_ruta_de_imagen)` |
+| Pantalla Principal | <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 46 52" src="https://github.com/user-attachments/assets/602a518e-d642-4784-9854-df0c83dedcfb" /> | Módulo Interactivo | <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 24" src="https://github.com/user-attachments/assets/28cc02e2-447b-4692-bedc-c6d781ca29db" /> | <img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-07-25 at 13 47 28" src="https://github.com/user-attachments/assets/1542fbd8-b736-44e5-b179-d170198f241e" />
 
 ---
 
